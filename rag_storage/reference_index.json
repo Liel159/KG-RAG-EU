@@ -1,0 +1,37 @@
+{
+  "documents": {
+    "EUR-Lex - 32002R0178 - EN.html": {
+      "file_name": "EUR-Lex - 32002R0178 - EN.html",
+      "regulation_ids": [
+        "32002R0178"
+      ],
+      "primary_ref": "32002R0178",
+      "indexed_at": "2026-05-18T15:21:06.427544Z"
+    },
+    "EUR-Lex - 32003R1829 - EN.html": {
+      "file_name": "EUR-Lex - 32003R1829 - EN.html",
+      "regulation_ids": [
+        "32003R1829"
+      ],
+      "primary_ref": "32003R1829",
+      "indexed_at": "2026-05-18T15:21:06.453456Z"
+    },
+    "L_2006404EN.01002601.xml.html": {
+      "file_name": "L_2006404EN.01002601.xml.html",
+      "regulation_ids": [
+        "REGULATION (EC) No 1925/2006"
+      ],
+      "primary_ref": "REGULATION (EC) No 1925/2006",
+      "indexed_at": "2026-05-18T15:21:06.502999Z"
+    },
+    "L_2008354EN.01000101.xml.html": {
+      "file_name": "L_2008354EN.01000101.xml.html",
+      "regulation_ids": [
+        "REGULATION (EC) No 1331/2008"
+      ],
+      "primary_ref": "REGULATION (EC) No 1331/2008",
+      "indexed_at": "2026-05-18T15:21:06.538367Z"
+    }
+  },
+  "created_at": "2026-05-18T15:21:06.331579Z"
+}
